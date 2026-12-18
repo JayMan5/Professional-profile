@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jesse Ojotule Friday — Cybersecurity &amp; Software Engineer</title>
+  <meta name="description" content="Portfolio of Jesse Ojotule Friday — Cybersecurity Specialist & Software Developer (BSc Cyber Security). Applied AI, hardened APIs, biometric systems, and security auditing." />
+  <meta name="author" content="Jesse Ojotule Friday" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#080d0a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f8f5" media="(prefers-color-scheme: light)" />
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Jesse Ojotule Friday — Cybersecurity &amp; Software Engineer" />
+  <meta property="og:description" content="Building hardened APIs, prompt-injection-resistant RAG AI systems, and biometric security software." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jesse Ojotule Friday — Cybersecurity &amp; Software Engineer" />
+  <meta name="twitter:description" content="Cybersecurity Specialist & Software Developer (BSc Cyber Security). Hardened APIs, RAG AI, Biometrics & Security Auditing." />
+
+  <!-- Inline Forest-Green SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080d0a' stroke='%2322c55e' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%2322c55e'%3EJF%3C/text%3E%3C/svg%3E" />
+
+  <!-- Zero-flash Theme Init -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jf-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Mobile Topbar (< 900px) -->
+  <header class="mobile-topbar">
+    <a href="#about" class="mobile-brand mono">~/jesse-friday</a>
+    <div class="mobile-topbar-actions">
+      <a href="#contact" class="mini-btn mono">Contact</a>
+      <button id="mobile-theme-toggle" class="mini-btn mono" type="button" aria-label="Toggle color theme">Theme</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- Sticky Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="portrait-wrap">
+          <img class="portrait" src="assets/jesse-portrait.jpg" alt="Jesse Ojotule Friday" />
+        </div>
+
+        <h1>Jesse Ojotule Friday</h1>
+        <p class="role">Cybersecurity &amp; Software Engineer</p>
+        <p class="location mono">Abuja, NG · On-site / Hybrid / Remote</p>
+
+        <p class="sidebar-bio">
+          BSc Cyber Security graduate from Bingham University. I build hardened APIs, prompt-injection-resistant RAG AI systems, and biometric security software.
+        </p>
+
+        <div class="sidebar-actions">
+          <a class="btn btn-primary" href="assets/Jesse-Ojotule-Friday-CV.pdf" target="_blank" rel="noopener">
+            Download CV
+          </a>
+          <a class="btn btn-secondary" href="https://drive.google.com/drive/u/0/mobile/folders/17iQXSRWtW7gDoHpUIjWoQymkLcI82K-D?usp=sharing" target="_blank" rel="noopener">
+            Demo Videos ↗
+          </a>
+        </div>
+      </div>
+
+      <nav class="side-nav mono" aria-label="Section navigation">
+        <a href="#about" class="nav-link active">01. About &amp; Solutions</a>
+        <a href="#experience" class="nav-link">02. Experience</a>
+        <a href="#projects" class="nav-link">03. Projects</a>
+        <a href="#certifications" class="nav-link">04. Certifications</a>
+        <a href="#skills" class="nav-link">05. Technical Skills</a>
+        <a href="#faq" class="nav-link">06. FAQ</a>
+        <a href="#contact" class="nav-link">07. Contact</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="social-links mono">
+          <a href="mailto:jessefriday565@gmail.com">Email</a>
+          <span>/</span>
+          <a href="https://github.com/JayMan5" target="_blank" rel="noopener">GitHub</a>
+          <span>/</span>
+          <a href="https://www.linkedin.com/in/jesse-friday-3399423b2" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <button id="theme-toggle" class="mode-btn mono" type="button" aria-label="Toggle color theme">
+          [mode: dark → light]
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Editorial Content -->
+    <main class="content">
+      <!-- 01. About & Interactive Solutions -->
+      <section class="block" id="about">
+        <div class="block-label mono">01 // About &amp; What I Build</div>
+        <div class="about-card">
+          <p class="lead-text">
+            I’m a <strong>Cybersecurity Specialist and Software Developer</strong> focused on building systems that are both capable and hardened by default. My work spans real-time Web3 threat intelligence, multimodal biometric access control, retrieval-augmented AI systems, and encrypted desktop tooling—backed by independent security auditing (<code>nmap</code>, TLS 1.3 analysis, and auth-bypass testing).
+          </p>
+
+          <!-- Interactive Solution Tabs -->
+          <div class="solution-tabs" role="tablist" aria-label="Core engineering tracks">
+            <button class="tab-btn mono active" role="tab" aria-selected="true" data-tab="security">01. Security &amp; Auditing</button>
+            <button class="tab-btn mono" role="tab" aria-selected="false" data-tab="ai">02. Applied AI &amp; RAG</button>
+            <button class="tab-btn mono" role="tab" aria-selected="false" data-tab="apis">03. Hardened APIs &amp; Apps</button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel active" id="tab-security" role="tabpanel">
+              <p class="panel-desc">Independent vulnerability assessments, API authentication hardening, TLS 1.3 configuration, and cryptographic data protection.</p>
+              <div class="panel-meta mono">
+                <span><strong>Deliverables:</strong> Nmap/TLS audits, HMAC/bcrypt auth, rate limiting, AES/Fernet tooling</span>
+                <span><strong>Proof:</strong> WalletShield NG · STEGLock · Cisco Ethical Hacker</span>
+              </div>
+            </div>
+            <div class="tab-panel" id="tab-ai" role="tabpanel" hidden>
+              <p class="panel-desc">Production-style Retrieval-Augmented Generation (RAG) pipelines with automated web scraping, confidence scoring, and prompt-injection safeguards.</p>
+              <div class="panel-meta mono">
+                <span><strong>Deliverables:</strong> FastAPI + Streamlit RAG apps, grounded knowledge bases, input sanitisation</span>
+                <span><strong>Proof:</strong> LibChat · Insta-Aid (NITDA)</span>
+              </div>
+            </div>
+            <div class="tab-panel" id="tab-apis" role="tabpanel" hidden>
+              <p class="panel-desc">Low-latency async backends, offline-first desktop applications, and clean user experiences engineered for reliability under constraints.</p>
+              <div class="panel-meta mono">
+                <span><strong>Deliverables:</strong> Async Python/Flask/FastAPI services, biometrics, UED &amp; web platforms</span>
+                <span><strong>Proof:</strong> Multimodal Biometric Access · WalletShield NG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. Experience & Education -->
+      <section class="block" id="experience">
+        <div class="block-label mono">02 // Experience &amp; Education</div>
+
+        <article class="item">
+          <div class="item-head">
+            <h3>Software Developer — Multimodal Biometric Office Access System</h3>
+            <span class="year mono">2026 · Client Project</span>
+          </div>
+          <ul class="item-list">
+            <li>Delivered a desktop biometric access-control system combining face and fingerprint recognition for restricted office access.</li>
+            <li>Built a multimodal pipeline fusing FaceNet (512-dim embeddings) with a custom fingerprint matcher (Gabor filtering, Otsu binarisation, Crossing Number minutiae extraction) over commercial SDKs.</li>
+            <li>Implemented weighted score-level fusion with graceful degradation and tuned thresholds empirically against SOCOFing/LFW datasets via weight-sweep analysis.</li>
+            <li>Hardened the admin layer with bcrypt hashing, brute-force lockout, and an offline-first SQLite architecture.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <h3>Software Developer — LibChat (Academic Library RAG Chatbot)</h3>
+            <span class="year mono">2026 · Client Project</span>
+          </div>
+          <ul class="item-list">
+            <li>Delivered a production-style conversational AI system built on Retrieval-Augmented Generation (RAG) with a FastAPI backend and Streamlit front-end.</li>
+            <li>Engineered an automated web-scraping pipeline to index institutional knowledge sources.</li>
+            <li>Implemented confidence scoring and hardened the system against prompt-injection attacks via input sanitisation and strict knowledge-grounding safeguards.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <h3>Software Engineer Intern — NITDA Nigeria (Insta-Aid)</h3>
+            <span class="year mono">Apr 2024 – Sep 2024 · Abuja</span>
+          </div>
+          <ul class="item-list">
+            <li>Completed a 6-month on-site internship in Abuja focusing on DevOps and certified product development.</li>
+            <li>Contributed to <strong>Insta-Aid</strong>, a healthcare assistant chatbot guiding users through emergency first-aid response steps.</li>
+            <li>Led research and collection of localized first-aid protocols forming the chatbot’s grounded knowledge base.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <h3>BSc in Cyber Security — Bingham University</h3>
+            <span class="year mono">2021 – 2025 · Karu, Nigeria</span>
+          </div>
+          <p class="item-desc">
+            Bachelor of Science in Cyber Security. Final-year project: <em>“Design and Development of an Image Steganography Application.”</em>
+          </p>
+        </article>
+      </section>
+
+      <!-- 03. Flagship Projects -->
+      <section class="block" id="projects">
+        <div class="block-label-row">
+          <div class="block-label mono" style="margin-bottom:0;">03 // Flagship Projects</div>
+          <div class="filter-bar mono" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="security" type="button">Security / Crypto</button>
+            <button class="filter-btn" data-filter="ai" type="button">AI / RAG</button>
+            <button class="filter-btn" data-filter="biometrics" type="button">Biometrics</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="security">
+            <div class="project-top">
+              <h3>WalletShield NG</h3>
+              <span class="badge mono">PROD API</span>
+            </div>
+            <p class="project-desc">
+              Real-time Solana &amp; EVM wallet risk-scoring API evaluating wallets across 6 risk dimensions with confidence calibration. Built with async Python/Flask (<code>asyncio.gather()</code>), 5 threat-intel APIs, fail-loud reliability, and deployed on a 2GB Ubuntu VPS (Gunicorn/Nginx/systemd/Tailscale Funnel).
+            </p>
+            <div class="impact-line mono">
+              <strong>Hardening:</strong> HMAC constant-time auth · Rate limiting · Independent nmap/TLS 1.3 audit · Monetized on RapidAPI
+            </div>
+            <div class="tags mono">
+              <span class="tag">Python/Flask</span>
+              <span class="tag">AsyncIO</span>
+              <span class="tag">TLS 1.3</span>
+              <span class="tag">RapidAPI</span>
+            </div>
+            <div class="project-links mono">
+              <a href="https://drive.google.com/drive/u/0/mobile/folders/17iQXSRWtW7gDoHpUIjWoQymkLcI82K-D?usp=sharing" target="_blank" rel="noopener">Demo Videos ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="biometrics security">
+            <div class="project-top">
+              <h3>Multimodal Biometric Access</h3>
+              <span class="badge mono">BIOMETRICS</span>
+            </div>
+            <p class="project-desc">
+              Offline-first biometric security system fusing FaceNet 512-dim embeddings with a custom Gabor/Otsu/Crossing-Number fingerprint matcher. Includes graceful single-modality fallback when a modality fails.
+            </p>
+            <div class="impact-line mono">
+              <strong>Calibration &amp; Security:</strong> SOCOFing/LFW weight-sweep EER tuning · bcrypt + brute-force lockout · Offline SQLite
+            </div>
+            <div class="tags mono">
+              <span class="tag">FaceNet</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">bcrypt</span>
+            </div>
+            <div class="project-links mono">
+              <a href="https://drive.google.com/drive/u/0/mobile/folders/17iQXSRWtW7gDoHpUIjWoQymkLcI82K-D?usp=sharing" target="_blank" rel="noopener">Demo Videos ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai security">
+            <div class="project-top">
+              <h3>LibChat</h3>
+              <span class="badge mono">RAG AI</span>
+            </div>
+            <p class="project-desc">
+              Production-style academic library RAG chatbot powered by FastAPI and Streamlit with an automated institutional web-scraping pipeline.
+            </p>
+            <div class="impact-line mono">
+              <strong>AI Safety:</strong> Prompt-injection input sanitisation · Confidence scoring · Strict knowledge grounding
+            </div>
+            <div class="tags mono">
+              <span class="tag">FastAPI</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">RAG</span>
+              <span class="tag">AI Security</span>
+            </div>
+            <div class="project-links mono">
+              <a href="https://github.com/JayMan5/LibChat" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://drive.google.com/drive/u/0/mobile/folders/17iQXSRWtW7gDoHpUIjWoQymkLcI82K-D?usp=sharing" target="_blank" rel="noopener">Demo Videos ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="security">
+            <div class="project-top">
+              <h3>STEGLock</h3>
+              <span class="badge mono">CRYPTO</span>
+            </div>
+            <p class="project-desc">
+              Secure image steganography desktop application enabling users to embed and extract encrypted payloads inside images using Fernet/AES encryption and a CustomTkinter GUI.
+            </p>
+            <div class="impact-line mono">
+              <strong>Packaging:</strong> Standalone Windows executable · Final-year BSc Cyber Security project
+            </div>
+            <div class="tags mono">
+              <span class="tag">Python</span>
+              <span class="tag">Fernet/AES</span>
+              <span class="tag">CustomTkinter</span>
+              <span class="tag">Windows EXE</span>
+            </div>
+            <div class="project-links mono">
+              <a href="https://github.com/JayMan5/STEGLock" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://drive.google.com/drive/u/0/mobile/folders/17iQXSRWtW7gDoHpUIjWoQymkLcI82K-D?usp=sharing" target="_blank" rel="noopener">Demo Videos ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04. Certifications -->
+      <section class="block" id="certifications">
+        <div class="block-label mono">04 // Verified Certifications</div>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <button class="cert-thumb-btn" type="button" data-cert-img="assets/cert-cisco-ethical-hacker.jpg" data-cert-title="Cisco Networking Academy — Ethical Hacker (Aug 2025)">
+              <img src="assets/cert-cisco-ethical-hacker.jpg" alt="Cisco Networking Academy Ethical Hacker Certificate" loading="lazy" />
+              <span class="cert-zoom mono">Click to inspect ↗</span>
+            </button>
+            <div class="cert-info">
+              <div class="item-head">
+                <h3>Ethical Hacker</h3>
+                <span class="year mono">05 Aug 2025</span>
+              </div>
+              <p class="item-desc">Cisco Networking Academy · Bingham University Academy</p>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <button class="cert-thumb-btn" type="button" data-cert-img="assets/cert-nitda-ncair.jpg" data-cert-title="NITDA & NCAIR — Product Development (Sep 2024)">
+              <img src="assets/cert-nitda-ncair.jpg" alt="NITDA and NCAIR Product Development Certificate" loading="lazy" />
+              <span class="cert-zoom mono">Click to inspect ↗</span>
+            </button>
+            <div class="cert-info">
+              <div class="item-head">
+                <h3>Product Development</h3>
+                <span class="year mono">11 Sep 2024</span>
+              </div>
+              <p class="item-desc">NITDA &amp; National Center for Artificial Intelligence and Robotics (NCAIR)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. Technical Skills -->
+      <section class="block" id="skills">
+        <div class="block-label mono">05 // Technical Stack &amp; Capabilities</div>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 class="mono">Security &amp; Auditing</h3>
+            <p>Ethical Hacking, Penetration Testing Fundamentals, Nmap, TLS 1.3 Analysis, Auth-Bypass Testing, Prompt-Injection Hardening, HMAC, bcrypt, Fernet/AES</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">Backend &amp; App Dev</h3>
+            <p>Python, FastAPI, Flask, AsyncIO, Streamlit, CustomTkinter, SQLite, REST APIs, HTML/CSS/JS</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">AI &amp; Biometrics</h3>
+            <p>RAG Pipelines, Confidence Calibration, FaceNet Embeddings, OpenCV, Gabor Filtering, Score-Level Fusion</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">DevOps &amp; Delivery</h3>
+            <p>Docker, Git / CI-CD, Ubuntu VPS, Nginx, Gunicorn, systemd, Tailscale Funnel, Product &amp; Project Management</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. Recruiter FAQ -->
+      <section class="block" id="faq">
+        <div class="block-label mono">06 // Recruiter Quick-Answers (FAQ)</div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-q">What roles and work arrangements are you open to? <span class="mono faq-icon">+</span></summary>
+            <p class="faq-a">I’m open to full-time, contract, and internship/junior roles in Cybersecurity, AppSec, Backend Engineering, and Applied AI—On-site in Abuja, Hybrid, or Remote globally.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q">Where can I watch live walkthroughs of your projects? <span class="mono faq-icon">+</span></summary>
+            <p class="faq-a">Recorded demos of WalletShield NG, the Multimodal Biometric Access System, LibChat, and STEGLock are available in my <a href="https://drive.google.com/drive/u/0/mobile/folders/17iQXSRWtW7gDoHpUIjWoQymkLcI82K-D?usp=sharing" target="_blank" rel="noopener">Google Drive Demo Folder ↗</a>, and source code for public projects is on <a href="https://github.com/JayMan5" target="_blank" rel="noopener">GitHub</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q">What security auditing practices do you bring to a team? <span class="mono faq-icon">+</span></summary>
+            <p class="faq-a">Beyond Cisco Ethical Hacker training, I conduct AI-assisted independent security audits on production APIs—combining <code>nmap</code>, TLS 1.3 inspection, and auth-bypass testing—and implement defensive controls such as constant-time HMAC verification, brute-force lockouts, and prompt-injection hardening for LLM/RAG systems.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 07. Contact -->
+      <section class="block" id="contact">
+        <div class="block-label mono">07 // Get In Touch</div>
+        <div class="contact-card">
+          <div class="contact-intro">
+            <h3>Let’s build something secure.</h3>
+            <p>Available for Cybersecurity, AppSec, Backend, and Applied AI roles (On-site in Abuja, Hybrid, or Remote).</p>
+            <div class="contact-direct mono">
+              <span>jessefriday565@gmail.com</span>
+              <button id="copy-email" class="mini-btn mono" type="button">Copy Email</button>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-row">
+              <label>
+                <span class="mono">Name</span>
+                <input type="text" id="sender-name" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <span class="mono">Email</span>
+                <input type="email" id="sender-email" name="email" placeholder="you@company.com" required />
+              </label>
+            </div>
+            <label>
+              <span class="mono">Message</span>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about the role, project, or security audit..." required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <span id="form-status" class="form-status mono" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="site-footer mono">
+        <span>© 2026 Jesse Ojotule Friday · Built for GitHub Pages</span>
+        <a href="#about">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Certificate Lightbox Modal -->
+  <div id="cert-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-close-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <span id="modal-title" class="mono">Certificate</span>
+        <button id="modal-close" class="mini-btn mono" type="button" aria-label="Close certificate preview">Close [ESC]</button>
+      </div>
+      <img id="modal-img" src="" alt="Certificate preview" />
+    </div>
+  </div>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfilePage",
+          "@id": "#profilepage",
+          "name": "Jesse Ojotule Friday — Cybersecurity & Software Engineer",
+          "about": { "@id": "#person" },
+          "mainEntity": { "@id": "#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "#person",
+          "name": "Jesse Ojotule Friday",
+          "jobTitle": "Cybersecurity & Software Engineer",
+          "description": "BSc Cyber Security graduate from Bingham University specializing in hardened APIs, RAG AI systems, multimodal biometrics, and ethical hacking.",
+          "email": "jessefriday565@gmail.com",
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Bingham University"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Abuja",
+            "addressCountry": "NG"
+          },
+          "sameAs": [
+            "https://github.com/JayMan5",
+            "https://www.linkedin.com/in/jesse-friday-3399423b2"
+          ],
+          "knowsAbout": [
+            "Cybersecurity",
+            "Ethical Hacking",
+            "Python",
+            "FastAPI",
+            "Flask",
+            "RAG AI Systems",
+            "Biometric Authentication",
+            "Docker",
+            "TLS 1.3"
+          ]
+        }
+      ]
+    }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

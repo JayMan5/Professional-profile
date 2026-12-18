@@ -1,0 +1,7 @@
+# Exclude raw source files, screenshots, and mockups
+CV(JESSE FRIDAY).PDF
+LinkedIn Link
+Screenshot_*.png
+photo_*.jpg
+mockups/
+.DS_Store
